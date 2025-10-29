@@ -1,6 +1,6 @@
 package heap
 
-func Sort(arr []int) {
+func Sort(arr []int) []int {
 	n := len(arr)
 
 	for i := n/2 - 1; i >= 0; i-- {
@@ -11,6 +11,7 @@ func Sort(arr []int) {
 		arr[0], arr[i] = arr[i], arr[0]
 		heapify(arr, i, 0)
 	}
+	return arr
 }
 
 func heapify(arr []int, n, i int) {

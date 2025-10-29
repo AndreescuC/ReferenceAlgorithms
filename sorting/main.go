@@ -3,6 +3,8 @@ package main
 import (
 	"fmt"
 
+	"sorting/heap"
+	"sorting/insert"
 	"sorting/merge"
 	"sorting/quick"
 )
@@ -12,4 +14,6 @@ func main() {
 
 	fmt.Println(merge.Sort(arr))
 	fmt.Println(quick.Sort(arr))
+	fmt.Println(heap.Sort(arr))
+	fmt.Println(insert.Sort(arr))
 }
